@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://he58vkek1wf7"]
+
+[ext_resource type="Script" uid="uid://d1uepx7c6ps77" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="Control" unique_id=1950689224]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=45220270]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 5.0
+offset_right = 1282.0
+offset_bottom = 724.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1285951860]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=124420332]
+light_mask = 31
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 43
+text = "PRESS YES TO BEGIN"
+horizontal_alignment = 1
+uppercase = true
+max_lines_visible = 7
+visible_characters = 21
+visible_ratio = 1.1666666
+
+[node name="Button" type="Button" parent="CenterContainer/VBoxContainer" unique_id=33073626]
+custom_minimum_size = Vector2(20, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "YES"
+
+[node name="Button2" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1266784627]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "QUIT"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
